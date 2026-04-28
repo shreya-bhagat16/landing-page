@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nova Watch</title>
+
+    <!-- CSS Link -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav>
+    <h2>Nova</h2>
+    <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#">Buy</a></li>
+    </ul>
+</nav>
+
+<!-- Hero Section -->
+<section class="hero">
+    <h1>Redefining Time</h1>
+    <p>The all-new Nova Smartwatch. Elegant. Powerful. Minimal.</p>
+
+    <div class="buttons">
+        <button class="primary" onclick="alert('Product coming soon!')">
+            Buy Now
+        </button>
+
+        <button class="secondary" onclick="document.getElementById('features').scrollIntoView({behavior:'smooth'})">
+            Learn More
+        </button>
+    </div>
+
+    <img src="https://images.unsplash.com/photo-1518770660439-4636190af475" alt="smartwatch">
+</section>
+
+<!-- Features Section -->
+<section class="features" id="features">
+    <div class="card">
+        <h3>Elegant Design</h3>
+        <p>Sleek aluminum finish with premium feel.</p>
+    </div>
+
+    <div class="card">
+        <h3>Health Tracking</h3>
+        <p>Monitor heart rate, steps, and sleep.</p>
+    </div>
+
+    <div class="card">
+        <h3>All-Day Battery</h3>
+        <p>Stay powered for up to 48 hours.</p>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer>
+    <p>© 2026 Nova Inc. All rights reserved.</p>
+</footer>
+
+</body>
+</html>

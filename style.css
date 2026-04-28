@@ -1,0 +1,80 @@
+* {
+    transition: all 0.3s ease;
+}
+body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background: #ffffff;
+    color: #1d1d1f;
+}
+
+/* Navbar */
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 60px;
+    font-size: 14px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+    color: #555;
+}
+
+/* Hero */
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.hero h1 {
+    font-size: 48px;
+}
+
+.hero p {
+    font-size: 18px;
+    color: #6e6e73;
+}
+
+.hero img {
+   margin-top: 40px;
+    width: 60%;
+    border-radius: 20px;
+}
+
+/* Buttons */
+button:hover {
+    transform: scale(1.05);
+    opacity: 0.9;
+}
+
+.primary {
+    background: #0071e3;
+    color: white;
+}
+
+.secondary {
+    background: transparent;
+    border: 1px solid #ccc;
+}
+
+/* Features */
+.features {
+    text-align: center;
+    padding: 60px;
+    background: #f5f5f7;
+}
+
+.card {
+    margin: 20px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: black;
+    color: white;
+}
